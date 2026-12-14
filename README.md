@@ -1,2 +1,2 @@
-# sitema_gym
+# sistema_gym
 Sistema de gestión para gimnasios
